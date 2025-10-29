@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechOrbit - Professional Solutions</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="nav-hover-zone" aria-hidden="true"></div>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <h2>TechOrbit</h2>
+        </div>
+  <ul id="nav-menu" class="nav-menu" aria-hidden="true">
+          <li class="nav-item">
+            <a href="#home" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#services" class="nav-link">Services</a>
+          </li>
+          <li class="nav-item">
+            <a href="#portfolio" class="nav-link">Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+        <div
+          class="nav-toggle"
+          id="mobile-menu"
+          role="button"
+          aria-controls="nav-menu"
+          aria-expanded="false"
+          tabindex="0"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <canvas id="hero-particles" aria-hidden="true"></canvas>
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title gradient-text">
+            Professional Solutions for Your Business
+          </h1>
+          <p class="hero-description">
+            We deliver innovative solutions that drive growth and success for
+            companies worldwide.
+          </p>
+          <div class="hero-buttons">
+            <a href="#services" class="btn btn-primary">Our Services</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="hero-placeholder">
+            <span>Company Image</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header">
+          <h2>About TechOrbit</h2>
+          <p>
+            Learn more about our mission, values, and the team behind our
+            success
+          </p>
+        </div>
+        <div class="about-content">
+          <div class="about-text">
+            <h3>Why Choose TechOrbit?</h3>
+            <p>
+              With years of experience in the industry, we have built a
+              reputation for delivering exceptional results. Our team of experts
+              combines technical expertise with creative solutions to help
+              businesses achieve their goals.
+            </p>
+            <ul class="about-features">
+              <li>✓ Proven track record of success</li>
+              <li>✓ Expert team of professionals</li>
+              <li>✓ Innovative solutions</li>
+              <li>✓ 24/7 customer support</li>
+            </ul>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <h3>500+</h3>
+              <p>Projects Completed</p>
+            </div>
+            <div class="stat">
+              <h3>50+</h3>
+              <p>Happy Clients</p>
+            </div>
+            <div class="stat">
+              <h3>5+</h3>
+              <p>Years Experience</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <canvas
+        class="section-particles"
+        data-colors="#34d399,#10b981,#6ee7b7"
+        data-density="20000"
+        aria-hidden="true"
+      ></canvas>
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Services</h2>
+          <p>Comprehensive solutions tailored to your business needs</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">🔧</div>
+            <h3>Consulting</h3>
+            <p>
+              Strategic business consulting to help you make informed decisions
+              and optimize your operations.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">💻</div>
+            <h3>Development</h3>
+            <p>
+              Custom software development and technical solutions designed to
+              meet your specific requirements.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">📈</div>
+            <h3>Analytics</h3>
+            <p>
+              Data analysis and business intelligence services to drive growth
+              and improve performance.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🎨</div>
+            <h3>Design</h3>
+            <p>
+              Creative design services including branding, web design, and
+              marketing materials.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🚀</div>
+            <h3>Marketing</h3>
+            <p>
+              Digital marketing strategies to increase your online presence and
+              reach your target audience.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🛡️</div>
+            <h3>Support</h3>
+            <p>
+              Ongoing support and maintenance services to ensure your systems
+              run smoothly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+      <canvas
+        class="section-particles"
+        data-colors="#f472b6,#fb7185,#fca5a5"
+        data-density="20000"
+        aria-hidden="true"
+      ></canvas>
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Portfolio</h2>
+          <p>Explore some of our recent projects and success stories</p>
+        </div>
+        <div class="portfolio-grid">
+          <div class="portfolio-item">
+            <div class="portfolio-image">
+              <div class="portfolio-placeholder">Project 1</div>
+            </div>
+            <div class="portfolio-content">
+              <h3>E-commerce Platform</h3>
+              <p>
+                Complete online store development with payment integration and
+                inventory management.
+              </p>
+            </div>
+          </div>
+          <div class="portfolio-item">
+            <div class="portfolio-image">
+              <div class="portfolio-placeholder">Project 2</div>
+            </div>
+            <div class="portfolio-content">
+              <h3>Mobile App</h3>
+              <p>
+                Cross-platform mobile application with real-time features and
+                user management.
+              </p>
+            </div>
+          </div>
+          <div class="portfolio-item">
+            <div class="portfolio-image">
+              <div class="portfolio-placeholder">Project 3</div>
+            </div>
+            <div class="portfolio-content">
+              <h3>Data Analytics Dashboard</h3>
+              <p>
+                Business intelligence dashboard with interactive charts and
+                reporting capabilities.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2>Get In Touch</h2>
+          <p>Ready to start your next project? Contact us today!</p>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <h4>Address</h4>
+                <p>123 Business Street<br />City, State 12345</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <h4>Phone</h4>
+                <p>+1 (555) 123-4567</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <h4>Email</h4>
+                <p>info@ourcompany.com</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form">
+            <form>
+              <div class="form-group">
+                <input type="text" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <input type="email" placeholder="Your Email" required />
+              </div>
+              <div class="form-group">
+                <input type="text" placeholder="Subject" required />
+              </div>
+              <div class="form-group">
+                <textarea
+                  placeholder="Your Message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Our Company</h3>
+            <p>Delivering innovative solutions for businesses worldwide.</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services">Consulting</a></li>
+              <li><a href="#services">Development</a></li>
+              <li><a href="#services">Analytics</a></li>
+              <li><a href="#services">Design</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#" class="social-link">LinkedIn</a>
+              <a href="#" class="social-link">Twitter</a>
+              <a href="#" class="social-link">Facebook</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Our Company. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
